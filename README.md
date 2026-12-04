@@ -16,5 +16,5 @@ Desenvolvedora **Front-End** focada em interfaces responsivas, performance e boa
 
 ### Contato
 - [LinkedIn](https://linkedin.com/in/rejanenascimento)
-- [Portfólio](https://seu-portfolio.com)
+- [Portfólio](https://profilerejanenascimentofrontend.vercel.app/)
 - E-mail: `rejane.snasc@gmail.com`
