@@ -1,16 +1,20 @@
-# React + Vite
+# Olá, eu sou Rejane Nascimento
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Desenvolvedora **Front-End** focada em interfaces responsivas, performance e boas práticas de UI/UX.
 
-Currently, two official plugins are available:
+### Tecnologias & Ferramentas
+- **Core:** HTML5, CSS3, JavaScript (ES6+), TypeScript
+- **Frameworks & UI:** React, Vite, CSS Modular / Design Systems
+- **Back-End / BaaS & Deploy:** Vercel, Git, GitHub
+- **Design & Prototipação:** Canva
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Em destaque
+- **[First Career Advisory](https://www.firstcareeradvisory.com.br)** — Landing page institucional responsiva e bilíngue (PT/EN) desenvolvida com React, Vite e CSS modular, com foco em performance, identidade visual editorial e conversão via WhatsApp.
+- **[Jeon Engenharia e Consultoria](#https://www.jeonengenharia.com.br)** — Website institucional responsivo com suporte multilíngue (`i18n`), estruturado em React e TypeScript para posicionamento técnico no setor de engenharia.
+- **[O Mundo Mãe](#)** — Plataforma web e ecossistema digital desenvolvido com foco em experiência do usuário, clareza de navegação e validação de produto.
+- **[Portfólio Front-End](#)** — Aplicação web reunindo projetos, estudos de interface e evolução técnica em desenvolvimento front-end.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Contato
+- [LinkedIn](https://linkedin.com/in/rejanenascimento)
+- [Portfólio](https://seu-portfolio.com)
+- E-mail: `rejane.snasc@gmail.com`
