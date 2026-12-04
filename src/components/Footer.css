@@ -1,0 +1,8 @@
+/* Footer component styles */
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  background: #222;
+  color: #bbb;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "skills": "Habilidades",
+    "contact": "Contato"
+  },
+  "home": {
+    "badge": "DISPONÍVEL PARA PROJETOS",
+    "title": "DESENVOLVEDORA",
+    "subtitle": "FRONT-END",
+    "tag1": "FRONTEND",
+    "tag2": "DESIGN DE INTERFACE",
+    "tag3": "SISTEMAS DE ANIMAÇÃO",
+    "cta": "VER PROJETOS ↗",
+    "profileName": "REJANE NASCIMENTO",
+    "profileLocation": "BASEADO EM BELO HORIZONTE, BR",
+    "bio": "Encantada por unir design e código para criar experiências de usuário perfeitas.",
+    "experienceTitle": "EXPERIÊNCIA",
+    "experience": "4+ MESES",
+    "clientsTitle": "CLIENTES",
+    "clients": "3+",
+    "focusTitle": "FOCO",
+    "focus": "UX / UI",
+    "collaboratorsTitle": "PROJETOS",
+    "collaboratorsDesc": "Uma lista curada de parceiros e projetos.",
+    "capabilitiesIntro": "COMO POSSO AJUDAR"
+  },
+  "hero": {
+    "title": "Rejane Nascimento",
+    "subtitle": "Desenvolvedora Front-end",
+    "tagline": "Criando interfaces elegantes e funcionais."
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "educationTitle": "Educação",
+    "educationItems": [
+      "MBA em Direito do Trabalho",
+      "Pós-graduação em Gestão Estratégica de Pessoas",
+      "Graduação em Administração"
+    ],
+    "experienceTitle": "EXPERIÊNCIA PROFISSIONAL",
+    "experienceItems": [
+      "Front-end Developer (em transição de carreira)",
+      "Especialista em Recursos Humanos, Gestão de Pessoas e Processos (+20 anos)"
+    ]
+  },
+  "projects": {
+    "title": "Projetos",
+    "jeon": {
+      "name": "Jeon Engenharia",
+      "description": "Consultoria e engenharia de transmissão de linha e subestação."
+    },
+    "first": {
+      "name": "First Career Advisory",
+      "description": "Plataforma de orientação de carreira que desejam prospectar opotunidades no Brasil e no Exterior."
+    },
+    "omundomae": {
+      "name": "O Mundo Mãe",
+      "description": "Primeiro protótipo desenvolvido no Wix, uma comunidade para Mulheres em fase da maternidade."
+    }
+  },
+  "skills": {
+    "title": "Habilidades e Ferramentas",
+    "development": "Desenvolvimento",
+    "versioning": "Versionamento e publicação",
+    "tools": "Ferramentas de desenvolvimento"
+  },
+  "contact": {
+    "title": "Fale Comigo",
+    "email": "rejane.snasc@gmail.com",
+    "phone": "(31) 99973-9241",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "language": {
+    "pt": "PT-BR",
+    "en": "EN"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "home": {
+    "badge": "AVAILABLE FOR SELECT PROJECTS",
+    "title": "DEVELOPER",
+    "subtitle": "FRONT-END",
+    "tag1": "FRONTEND",
+    "tag2": "INTERFACE DESIGN",
+    "tag3": "MOTION SYSTEMS",
+    "cta": "VIEW PROJECTS ↗",
+    "profileName": "REJANE NASCIMENTO",
+    "profileLocation": "BASED IN BELO HORIZONTE, BR",
+    "bio": "Passionate about bridging design and code to create seamless user experiences.",
+    "experienceTitle": "EXPERIENCE",
+    "experience": "4+ MONTHS",
+    "clientsTitle": "CLIENTS",
+    "clients": "3",
+    "focusTitle": "FOCUS",
+    "focus": "UX/UI ",
+    "collaboratorsTitle": "COLLABORATORS",
+    "collaboratorsDesc": "A curated list of partners and projects.",
+    "capabilitiesIntro": "HOW I CAN HELP"
+  },
+  "about": {
+    "title": "About Me",
+    "educationTitle": "Education",
+    "educationItems": [
+      "MBA in Labor Law",
+      "Postgraduate Specialization in Strategic People Management",
+      "Bachelor's Degree in Business Administration"
+    ],
+    "experienceTitle": "Work Experience",
+    "experienceItems": [
+      "Front-end Developer (career transition)",
+      "Human Resources, People Management, and Processes Specialist (20+ years)"
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "jeon": {
+      "name": "Jeon Engenharia",
+      "description": "Transmission line and substation consulting and engineering."
+    },
+    "first": {
+      "name": "First Career Advisory",
+      "description": "Career guidance platform for those looking to pursue opportunities in Brazil and abroad."
+    },
+    "omundomae": {
+      "name": "O Mundo Mãe",
+      "description": "First prototype developed on Wix, a community for women in the motherhood phase."
+    }
+  },
+  "skills": {
+    "title": "Skills & Tools",
+    "development": "HTML, CSS, JavaScript, React",
+    "versioning": "Git, GitHub, Vercel",
+    "tools": "Visual Studio Code, Antigravity, Wix"
+  },
+  "contact": {
+    "title": "Reach Out to Me",
+    "email": "contato@contato.com",
+    "phone": "(31) 99999-9999",
+    "linkedin": "https://www.linkedin.com/in/rejanenascimento/",
+    "github": "https://github.com/rejanesnasc"
+  },
+  "language": {"pt": "PT-BR", "en": "EN"}
+}

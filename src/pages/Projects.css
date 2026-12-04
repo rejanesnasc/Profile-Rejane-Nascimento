@@ -1,0 +1,153 @@
+/* Projects page styles */
+.projects.page-section {
+  padding: 2rem;
+  background: #111;
+  color: #ddd;
+  text-align: center;
+
+  .projects-section .container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.projects-section h2 {
+  text-align: left;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+}
+#projects h2 {
+  text-align: left;
+  font-size: 2.5rem;
+}
+
+#projects .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 2.5rem;
+  row-gap: 2rem;
+}
+#projects .project-card {
+  text-align: center;
+}
+
+#projects .project-image {
+  width: 100%;
+  aspect-ratio: 20 / 11;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0;
+  
+}
+#projects .container {
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+#projects .project-image {
+  margin-left: auto;
+  margin-right: auto;
+}
+#projects h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 3.5rem;
+  line-height: 1.15;
+}
+#projects .project-card h3,
+#projects .project-card p {
+  text-align: left;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+#projects .project-card h3 {
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+#projects .project-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  margin-left: 10%;
+}
+
+#projects .project-links a {
+  text-decoration: none;
+}
+@media (max-width: 900px) {
+  #projects .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  #projects .project-image {
+    width: 100%;
+  }
+
+  #projects .project-card h3,
+  #projects .project-card p,
+  #projects .project-links {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+#projects .project-card h3 {
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.1rem;
+  margin-bottom: 0.45rem;
+}
+
+#projects .project-card h3::before {
+  content: " ";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4v7a4 4 0 0 0 4 4h11'/%3E%3Cpolyline points='15 11 19 15 15 19'/%3E%3C/svg%3E");
+}
+#projects .project-links {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.75rem;
+}
+
+#projects .project-links a,
+#projects .project-links a:visited {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  padding-bottom: 2px;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+#projects .project-links a:hover {
+  opacity: 0.75;
+  border-bottom-color: #ffffff;
+}

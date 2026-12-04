@@ -1,0 +1,114 @@
+/* Header component styles */
+.site-header {
+  background: #000000 !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 100%;
+  color: #a1a1aa;
+}
+
+
+.header-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 16px 40px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* Brand block */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+.brand-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.brand-name,
+.brand-portfolio {
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: #ffffff;
+}
+.brand-portfolio {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* Navigation */
+.nav-bar {
+  flex: 1;
+}
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-list a {
+  color: #a1a1aa;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  position: relative;
+  padding-bottom: 6px;
+  transition: color 0.2s;
+}
+.nav-list a:hover,
+.nav-list a.active {
+  color: #ffffff;
+}
+.nav-list a.active::after,
+.nav-list a:hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 1.5px;
+  width: 100%;
+  background: #ffffff;
+}
+
+/* Language selector */
+.lang-pill {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #a1a1aa;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.lang-pill:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .header-inner {
+    padding: 16px 20px;
+  }
+}
